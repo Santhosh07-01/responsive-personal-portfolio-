@@ -1,4 +1,4 @@
-# Durgadevi M — Responsive Personal Portfolio
+# Santhosh M — Responsive Personal Portfolio
 
 A mobile-first, one-page portfolio built with semantic HTML, CSS Grid/Flexbox, and JavaScript.
 
