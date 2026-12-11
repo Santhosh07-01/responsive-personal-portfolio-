@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Santhosh M - Computer Science Student Portfolio">
+  <title>Santhosh M | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="logo" href="#home">Santhosh<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button"
+              aria-label="Open navigation menu" aria-expanded="false"
+              aria-controls="navLinks">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Santhosh M</span></h1>
+        <h2>Computer Science Student</h2>
+        <p class="hero-copy">I enjoy learning new technologies and building creative, useful projects. I'm currently developing my skills in web development and programming.</p>
+        <a class="button" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-circle"></div>
+        <div class="art-card"><span> &lt;/&gt; </span><small>Learn · Build · Grow</small></div>
+        <div class="spark spark-one">✦</div>
+        <div class="spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container narrow">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-copy">I'm Santhosh, a Computer Science student who is passionate about technology, problem-solving, and creating projects. I like exploring how websites and software work, and I’m always looking for opportunities to learn, practice, and improve.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <p class="eyebrow">WHAT I WORK WITH</p>
+      <h2 class="section-title">My <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card"><span class="skill-icon">🌐</span><h3>HTML</h3><p>Semantic page structure</p></div>
+        <div class="skill-card"><span class="skill-icon">🎨</span><h3>CSS</h3><p>Responsive layouts and styling</p></div>
+        <div class="skill-card"><span class="skill-icon">⚡</span><h3>JavaScript</h3><p>Interactive web experiences</p></div>
+        <div class="skill-card"><span class="skill-icon">🐍</span><h3>Python</h3><p>Programming fundamentals</p></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="eyebrow">SOME THINGS I'VE WORKED ON</p>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <h3>Stock Price Predictor</h3>
+            <p>A machine-learning project exploring historical stock data and price prediction using regression techniques.</p>
+            <div class="tags"><span>Python</span><span>Machine Learning</span></div>
+            <a class="project-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <h3>Spam Email Classifier</h3>
+            <p>A text-classification project that identifies whether an email message is spam or not spam.</p>
+            <div class="tags"><span>Python</span><span>Naive Bayes</span></div>
+            <a class="project-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="project-number">03</div>
+            <h3>Customer Churn Analysis</h3>
+            <p>An analysis project that explores customer behaviour and patterns related to subscription cancellations.</p>
+            <div class="tags"><span>Data Analysis</span><span>Python</span></div>
+            <a class="project-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a>
+          </article>
+        </div>
+        <p class="project-note">Replace the GitHub links above with the URLs of your own project repositories before publishing.</p>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <p class="section-copy">I'm interested in learning, collaborating, and exploring internship opportunities. Feel free to reach out.</p>
+      <a class="button" href="mailto:your-email@example.com">Email Me <span aria-hidden="true">↗</span></a>
+      <p class="contact-note">Update <strong>your-email@example.com</strong> with your email address.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Santhosh M. Made with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
